@@ -37,6 +37,26 @@ TXT, PDF, PNG, JPG and JPEG. Maximum size: 5 MB.
 - The demo Flask secret key is not production-grade. Use a managed secret, HTTPS, stronger content validation and malware scanning before production use.
 - Empty the S3 bucket before deleting the stack if CloudFormation cannot remove a non-empty bucket.
 - AWS resources can incur charges. Delete the stack when finished and check that resources are removed.
+## 📸 Project Screenshots
+
+### 1. CloudFormation Stack
+![CloudFormation Stack](screenshots/01-cloudformation-stack.png)
+
+### 2. EC2 Instance
+![EC2 Instance](screenshots/02-ec2-instance.png)
+
+### 3. S3 Uploaded Files
+![S3 Uploaded Files](screenshots/03-s3-uploaded-files.png)
+
+### 4. AWS Lambda Function
+![Lambda Function](screenshots/04-lambda-function.png)
+
+### 5. SNS Email Notification
+![SNS Email Notification](screenshots/05-sns-email-confirmation.png)
+
+### 6. Flask Web Application
+![Web Application](screenshots/06-web-application.png)
+
 
 ## Push to GitHub
 ```bash
